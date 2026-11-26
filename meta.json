@@ -1,0 +1,23 @@
+{
+  "repo": "blackmagic-fusion-studio-advanced-setup",
+  "product": "Blackmagic Fusion Studio Advanced Setup",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "blackmagic-fusion-studio",
+    "blackmagic-fusion",
+    "how-to-install-blackmagic-fusion",
+    "how-to-setup-blackmagic-fusion",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "blackmagic-studio",
+    "studio-software"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Blackmagic Fusion Studio Advanced Setup"
+}
